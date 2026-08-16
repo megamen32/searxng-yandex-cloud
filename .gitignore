@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets — never commit real values
+searxng.env
+*.env
+!.env.example
+
+# Local SearXNG venvs that may live next to the plugin
+searx-pyenv/

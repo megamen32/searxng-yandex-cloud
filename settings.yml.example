@@ -1,0 +1,23 @@
+# Drop this block into /etc/searxng/settings.yml under `engines:`.
+#
+# Recommended: keep api_key empty and provide the secret through the
+# YANDEX_CLOUD_KEY environment variable (see /etc/searxng/searxng.env and the
+# SearXNG systemd unit's `EnvironmentFile=`).
+
+  - name: ycl
+    engine: ycl
+    shortcut: ycl
+    categories: general
+    timeout: 5.0
+    inactive: false
+    api_key: ""
+    folder_id: "REPLACE_WITH_YOUR_FOLDER_ID"
+    search_type: SEARCH_TYPE_RU
+    family_mode: FAMILY_MODE_NONE
+    sort_mode: SORT_MODE_BY_RELEVANCE
+    sort_order: SORT_ORDER_DESC
+    groups_on_page: 10
+    group_mode: GROUP_MODE_FLAT
+    docs_in_group: 1
+    max_passages: 3
+    l10n: LOCALIZATION_RU
